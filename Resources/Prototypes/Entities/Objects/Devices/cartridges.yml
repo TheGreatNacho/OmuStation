@@ -141,6 +141,20 @@
     stealGroup: WantedListCartridge
 
 - type: entity
+  parent: BaseAction
+  id: ActionMedTekAnalyzePatient
+  name: Analyze Patient
+  components:
+  - type: Action
+    icon:
+      sprite: Objects/Specific/Medical/healthanalyzer.rsi
+      state: icon
+    itemIconStyle: BigAction
+  - type: TargetAction
+  - type: EntityTargetAction
+    event: !type:MedTekAnalyzePatientEvent
+
+- type: entity
   parent: BasePDACartridge
   id: MedTekCartridge
   name: MedTek cartridge

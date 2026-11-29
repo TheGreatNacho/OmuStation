@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using Content.Server.CartridgeLoader.Cartridges;
 using Robust.Shared.Audio;
+using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom;
 using Content.Shared._Shitmed.Medical.HealthAnalyzer;
 
@@ -13,7 +15,7 @@ namespace Content.Server.Medical.Components;
 /// Requires <c>ItemToggleComponent</c>.
 /// </remarks>
 [RegisterComponent, AutoGenerateComponentPause]
-[Access(typeof(HealthAnalyzerSystem), typeof(CryoPodSystem))]
+[Access(typeof(HealthAnalyzerSystem), typeof(CryoPodSystem), typeof(MedTekCartridgeSystem))]
 public sealed partial class HealthAnalyzerComponent : Component
 {
     /// <summary>
@@ -76,4 +78,10 @@ public sealed partial class HealthAnalyzerComponent : Component
     /// </summary>
     [DataField]
     public HealthAnalyzerMode CurrentMode = HealthAnalyzerMode.Body;
+
+    [DataField]
+    public EntProtoId Action = "ActionMedTekAnalyzePatient";
+
+    [DataField]
+    public EntityUid? ActionEntity;
 }

@@ -44,6 +44,7 @@ log-probe-printout-entry = #{$number} / {$time} / {$accessor}
 astro-nav-program-name = AstroNav
 
 med-tek-program-name = MedTek
+medtek-analyze-patient-verb = Analyze Patient
 
 # NanoTask cartridge
 
