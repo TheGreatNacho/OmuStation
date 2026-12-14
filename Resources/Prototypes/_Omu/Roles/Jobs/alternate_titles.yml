@@ -175,6 +175,12 @@
     count: 3
 
 - type: localizedDataset
+  id: AlternateTitlesCoroner
+  values:
+    prefix: job-name-alt-coroner-
+    count: 4
+
+- type: localizedDataset
   id: AlternateTitlesVirologist
   values:
     prefix: job-name-alt-virologist-

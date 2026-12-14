@@ -148,6 +148,11 @@ job-name-alt-psychologist-1 = Therapist
 job-name-alt-psychologist-2 = Guidance Counselor
 job-name-alt-psychologist-3 = Psychiatrist
 
+job-name-alt-coroner-1 = Forensic Pathologist
+job-name-alt-coroner-2 = Autopsy Specialist
+job-name-alt-coroner-3 = Mortuary Technician
+job-name-alt-coroner-4 = Postmortem Analyst
+
 job-name-alt-virologist-1 = Epidemiologist
 job-name-alt-virologist-2 = Pathologist
 job-name-alt-virologist-3 = Immunologist

@@ -1,0 +1,43 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: job
+  id: Coroner
+  name: job-name-coroner
+  description: job-description-coroner
+  playTimeTracker: JobCoroner
+  requirements:
+  - !type:DepartmentTimeRequirement
+    department: Medical
+    time: 2.5h
+  startingGear: CoronerGear
+  icon: "JobIconParamedic"
+  supervisors: job-supervisors-cmo
+  guides: # goobstation
+  - MedicalDoctor
+  - Medical
+  - Medicine
+  goobcoins: 20 #Goob content
+  access:
+  - Medical
+  - Maintenance
+
+- type: startingGear
+  id: CoronerGear
+  equipment:
+    id: ParamedicPDA
+    ears: ClothingHeadsetMedical
+    # belt: ClothingBeltMedicalEMTFilled # Omu, available in loadout
+  storage:
+    back:
+    - EmergencyRollerBedSpawnFolded
+
+- type: chameleonOutfit
+  id: CoronerChameleonOutfit
+  job: Coroner
+  equipment:
+    head: ClothingHeadHatParamedicsoft
+    eyes: ClothingEyesHudMedical
+    mask: ClothingMaskSterile
+    neck: ClothingNeckStethoscope
+    outerClothing: ClothingOuterCoatParamedicWB
+    gloves: ClothingHandsGlovesLatex

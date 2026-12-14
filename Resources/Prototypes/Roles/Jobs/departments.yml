@@ -121,6 +121,7 @@
   roles:
   - Chemist
   - ChiefMedicalOfficer
+  - Coroner # Omu
   - MedicalMedicus # Omu
   - MedicalDoctor
   - MedicalIntern
